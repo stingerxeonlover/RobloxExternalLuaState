@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ExternalExecutor/ExternalExecutor.vcxproj" Id="74e06963-efc0-4d2c-9d51-ee66f4f5f9bf" />
+</Solution>

@@ -1,0 +1,24 @@
+# Visual Studio / MSVC build artifacts
+.vs/
+x64/
+Win32/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.idb
+*.tlog
+*.log
+*.user
+*.lastbuildstate
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+
+# Local prompt/workspace notes
+GEMINI.md
+Prompt.txt
